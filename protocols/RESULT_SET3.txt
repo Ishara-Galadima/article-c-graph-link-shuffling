@@ -1,0 +1,11 @@
+                                                    criterion               measure  estimate      low     high    met
+0                                         1 learned part adds                    AP    0.1284   0.0792   0.1770   True
+1  2 network on real or shuffled links: equal within 5 points                 share   -0.2635  -2.8509   2.2262   True
+2                          3 link information as a whole adds                 share   -0.5253  -5.3410   4.4952  False
+3                                          4 autoencoder adds                    AP    0.0623   0.0375   0.0932   True
+4                                            5 deviation adds                    AP    0.1116   0.0697   0.1465   True
+5            6 colleague correction changes less than 1 point                 share    0.1372  -0.4139   0.6719   True
+6                       7 deviation saves role-change reviews  reviews per employee  -14.0312 -43.1255  11.6407  False
+7                             8 three confirmed incidents add                 share    2.6772  -5.2057   9.4511  False
+{'Graph|P': np.float64(0.0648), 'Graph|P+A': np.float64(0.1271), 'Graph|P+A+V': np.float64(0.2387), 'Graph|P+A+own': np.float64(0.2382), 'Graph|A+V': np.float64(0.2126), 'Rewired|P+A+V': np.float64(0.2405), 'NoLearned|P+A+V': np.float64(0.1103), 'RewiredNet|P+A+V': np.float64(0.236)}
+{'Graph|P': 42.4, 'Graph|P+A': 46.2, 'Graph|P+A+V': 56.1, 'Graph|P+A+own': 55.9, 'Graph|A+V': 53.4, 'Rewired|P+A+V': 56.6, 'NoLearned|P+A+V': 40.5, 'RewiredNet|P+A+V': 56.3} {'Graph|P': 146.1, 'Graph|P+A': 74.9, 'Graph|P+A+V': 60.8, 'Graph|P+A+own': 62.2, 'Graph|A+V': 4.7, 'Rewired|P+A+V': 0.7, 'NoLearned|P+A+V': 106.2, 'RewiredNet|P+A+V': 63.4}

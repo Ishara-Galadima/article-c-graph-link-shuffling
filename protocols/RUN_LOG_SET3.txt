@@ -1,0 +1,5 @@
+2026-12-28 10:01 UTC: rules and code locked
+2026-12-28 10:04 UTC: list created once; not opened
+2026-12-28 11:27 UTC: scores locked
+2026-12-28 11:27 UTC: codes match; list opened; evaluation run
+2026-12-28 11:32 UTC: finished

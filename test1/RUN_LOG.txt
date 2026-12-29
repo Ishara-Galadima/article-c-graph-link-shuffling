@@ -1,0 +1,5 @@
+2026-12-25 07:46 UTC: protocol and code locked; rehearsed on a throwaway list (technical run only, with random scores for the evaluation).
+2026-12-25 07:49 UTC: list created once; not opened
+2026-12-25 08:33 UTC: scores locked
+2026-12-25 08:41 UTC: list opened, codes match, evaluation run once
+2026-12-25 08:45 UTC: RO2 passed, RO1 not passed (one interval includes zero). Post hoc check of peer deviation saved as posthoc_after_test.py.

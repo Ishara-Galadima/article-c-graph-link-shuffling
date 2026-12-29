@@ -1,0 +1,23 @@
+{
+ "cohort1_confirmed_incidents.csv": "1885d82a43595460331c57583fa44c52cb2c873c27d3b9e6cb824c05bf0e4e1c",
+ "cohort1_edges.csv.gz": "a4a01b1d31a8621a8f610edb9114ebb0e7e36a52bfb0d0cb726761262e41b22b",
+ "cohort2_confirmed_incidents.csv": "0f8caca366f8b531e30c8099c2ceb7eaa473fb5f1750ac96b7b76a3f48085a18",
+ "cohort2_edges.csv.gz": "cf99ab39fcf264048b59cbf8f170a34bca366cc666549578d3011ebad630a3b1",
+ "cohort3_confirmed_incidents.csv": "c9658c87145902f2e940a374ac770114e055e0d04ae4ce8dfd5792fade239c4a",
+ "cohort3_edges.csv.gz": "5080853c40541c6c6f2bd3506e3870b0e0a2dc918687d6a6852d37d55c7a6bba",
+ "cohort4_confirmed_incidents.csv": "24f9a7b405dbdb36a4d4f72db639e0d18daebe8fef7d4064570d902089cce974",
+ "cohort4_edges.csv.gz": "297d8f0b00fcab0ccd23d5da9c1fb7e2a4b21cf92d0fc581800ef80013348b23",
+ "cohort5_confirmed_incidents.csv": "553df52abe8de0ed0a55b275ebb6bfb66886a0206c38ca8f4042ff49b6a88cad",
+ "cohort5_edges.csv.gz": "acaf313c04c59dd87883e6457d58bb29a40de25f2eb39af02059fcb36092666f",
+ "cohort6_confirmed_incidents.csv": "e9f0aefce832e5431a821abf90bda6702e55b5963416adee881dd24343d51e4e",
+ "cohort6_edges.csv.gz": "9dbedcf320fd682760b5581d3168bddf1d373efb57654f51ca9933148236bca1",
+ "cohort7_confirmed_incidents.csv": "220fd0a3b18157c57a87678ea78be41dbe9e325ac5e3bf6b0d6b1b49c686d820",
+ "cohort7_edges.csv.gz": "53da6b7ce89933ad6239bfb907afe2a07f715c5d8548982e125ac981a6ad1cdb",
+ "cohort8_confirmed_incidents.csv": "3e8863d269280fe2c5d74524fde7f6adb992e0ab77b62f6b545fc5c188721cbd",
+ "cohort8_edges.csv.gz": "7b289299177cfb77912e06698771b981134bd0aea3648f2b09309a4592c454ec",
+ "SEALED_changed_accounts.csv": "bde8d57f8e869d34091cd3f144e9223ca121ba4e384de7fdffd8a68eba38d372",
+ "SEALED_malicious_days.csv": "9c9ef56292e86c021bd7eb5509aca75b7d36f3624e09f1ff0e2ff569b7ce708f",
+ "SEALED_ramp_days.csv": "90c90cfcaf8ed32eeb80f18e128f233d8f2455310ef2804e47a8f8bbdea5e756",
+ "generate_cohorts.py": "ad3313a115163aa313d44736315fc08f9e4a465430c4ec7a9913ad0472044012",
+ "vary.py": "fbdf5fe7abee97286f2a92fb70da4baa6728494decc124d61d87b251de87ee8a"
+}

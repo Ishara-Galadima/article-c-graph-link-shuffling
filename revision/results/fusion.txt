@@ -1,0 +1,17 @@
+                                     AP   share    role
+what                                                   
+corr PA                          -0.202     NaN     0.0
+corr PV                           0.180     NaN     0.0
+corr AV                           0.215     NaN     0.0
+corr Vown                         0.963     NaN     0.0
+sum of surprise (used)            0.185  53.957  4597.0
+sum of surprise (used) [scale m]  0.214  53.957  4597.0
+classifier weight 2               0.173  54.074  8446.0
+autoencoder weight 2              0.196  56.283  2843.0
+deviation weight 2                0.121  43.893  2064.0
+highest rank                      0.079  35.962  9569.0
+mean rank                         0.147  44.976  2679.0
+product of ranks                  0.144  44.665  2625.0
+constant 0.05/600                 0.169  53.499  5610.0
+constant 5/600                    0.180  52.149  3296.0
+(rank-1)/n                        0.187  54.041  4404.0

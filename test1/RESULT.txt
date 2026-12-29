@@ -1,0 +1,58 @@
+       method     AP    AUC  insiders   share  slow_insiders  slow_share  role_reviews
+     Counts|P 0.0018 0.5916        31  1.4722              6      1.2581             9
+   Counts|P+R 0.0026 0.6848        56  2.2045              8      1.5652            56
+ Counts|P+R+C 0.0083 0.7395       165 11.8103             28      4.3115            86
+      Graph|P 0.0506 0.7644       243 45.1841             62     51.8102         10734
+    Graph|P+R 0.1316 0.9117       266 51.2217             65     54.5665          6597
+  Graph|P+R+C 0.1675 0.9179       287 52.2103             70     53.1185          4925
+    History|P 0.0452 0.7579       239 43.5116             62     49.5119         10740
+  History|P+R 0.1275 0.9147       267 51.3359             68     55.6577          5945
+History|P+R+C 0.1547 0.9173       289 50.4119             73     54.2143          4033
+       Full|P 0.0459 0.7619       242 44.0443             65     50.6505         10740
+     Full|P+R 0.1266 0.9126       272 52.6455             67     56.6681          5607
+   Full|P+R+C 0.1544 0.9164       288 50.4595             72     55.1728          3959
+   Ref|Frozen 0.1534 0.9171       288 50.7929             73     57.2302          4772
+   Ref|EMA.02 0.1268 0.9134       286 47.8561             72     51.3848          3422
+    Ref|EMA.1 0.0865 0.9071       275 43.9111             71     48.2767          3261
+     Ref|SABM 0.1254 0.9141       283 46.9167             69     51.9570          3231
+      Ref|New 0.1550 0.9168       289 50.8968             73     55.5574          4048
+
+PAIRED BY EMPLOYEE: difference, 99% interval, p
+main share New - EMA.1: +6.99 [+5.47, +8.61] p=0.00001
+main share New - EMA.02: +3.04 [+2.04, +4.12] p=0.00001
+main share New - SABM: +3.98 [+2.54, +5.51] p=0.00001
+main share New - Frozen: +0.10 [-0.24, +0.40] p=0.43090
+slow share New - EMA.1: +7.28 [+3.82, +11.04] p=0.00001
+slow share New - EMA.02: +4.17 [+1.30, +7.24] p=0.00041
+slow share New - SABM: +3.60 [+0.25, +7.05] p=0.00645
+slow share New - Frozen: -1.67 [-3.10, -0.52] p=0.00021
+role reviews New - Frozen: -9.05 [-12.25, -6.16] p=0.00001
+role reviews New - EMA.1: +9.84 [+5.96, +13.81] p=0.00001
+role reviews New - SABM: +10.21 [+4.60, +15.96] p=0.00002
+main share RO1 - Graph|P+R: -0.76 [-3.72, +2.19] p=0.51068
+main share RO1 - Graph|P: +5.28 [+2.01, +8.69] p=0.00009
+main share RO1 - Counts|P+R: +48.26 [+43.37, +53.22] p=0.00001
+main share RO1 - Full|P: +6.42 [+2.88, +9.90] p=0.00002
+main share RO1 - History|P+R+C: +0.05 [-0.74, +0.86] p=0.88403
+main share RO1 - Graph|P+R+C: -1.75 [-3.01, -0.61] p=0.00010
+
+AVERAGE PRECISION RO1 minus comparator: difference, 99% interval
+Graph|P+R: +0.0228 [-0.0013, +0.0425]
+Graph|P: +0.1038 [+0.0805, +0.1279]
+Counts|P+R: +0.1518 [+0.1216, +0.1878]
+Full|P: +0.1085 [+0.0846, +0.1337]
+History|P+R+C: -0.0003 [-0.0060, +0.0055]
+Graph|P+R+C: -0.0130 [-0.0207, -0.0059]
+
+RO1 NOT PASSED
+RO2 detection against EMA PASSED
+RO2 role changes against Frozen PASSED
+RO2 slow poisoning against EMA PASSED
+RO2 PASSED
+method                 Full|P+R+C  Graph|P+R  Graph|P  Ref|New  Ref|Frozen  Ref|EMA.1  Ref|SABM
+type                                                                                           
+K1_leaver_removable          50.8       52.5     47.2     51.1        51.0       44.5      48.2
+K2_colleague_machines        90.6       81.3     89.0     90.7        90.6       83.9      88.6
+S1_slow_poisoning            55.2       54.6     51.8     55.6        57.2       48.3      52.0
+U1_cloud_upload              20.3       33.3     31.5     19.8        19.7       19.5      15.6
+U2_mail_forwarding           40.2       37.7     13.0     41.9        41.9       27.7      35.3

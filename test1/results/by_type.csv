@@ -1,0 +1,6 @@
+type,Full|P+R+C,Graph|P+R,Graph|P,Ref|New,Ref|Frozen,Ref|EMA.1,Ref|SABM
+K1_leaver_removable,50.8,52.5,47.2,51.1,51.0,44.5,48.2
+K2_colleague_machines,90.6,81.3,89.0,90.7,90.6,83.9,88.6
+S1_slow_poisoning,55.2,54.6,51.8,55.6,57.2,48.3,52.0
+U1_cloud_upload,20.3,33.3,31.5,19.8,19.7,19.5,15.6
+U2_mail_forwarding,40.2,37.7,13.0,41.9,41.9,27.7,35.3
