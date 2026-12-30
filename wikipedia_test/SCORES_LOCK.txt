@@ -1,0 +1,23 @@
+587dad79e3ad4b391e6018f0517194f1e3e643ebb3652d1bb2ccc85f510c82ac  /root/wk/runs/att_real_1.npz
+c3b77e6362c3f383f28cd6230ab3d5cd431f987503839593356feb324c5bd578  /root/wk/runs/att_real_2.npz
+0dda2689628ba4acd68db9706aeadd406a6cda03ad1d3f6058a159111531670d  /root/wk/runs/att_real_3.npz
+246692c0c693fe3fad29bff595654d05d9c311f8be14c4fbef211cd217893857  /root/wk/runs/att_shuf_1.npz
+a9f9f1d2536ecc344a2b4e9c04c6e9664a056f5788802f71a97743bf8ab12145  /root/wk/runs/att_shuf_2.npz
+717beca3fef84dc2799d63b77f2810df9a000abecccbf02ac87bc282d82da22c  /root/wk/runs/att_shuf_3.npz
+adca41ff472cbb901f7ae7955151e7d6a121eca90596e6966431b194743b8a1a  /root/wk/runs/mem_real_1.npz
+ab83992451fbc6ddcf4d2b29e89e206957a7456ccad72c7b3f3a27bb13bfb23a  /root/wk/runs/mem_real_2.npz
+8aecb23d2ba5cf56bf3e298ec1ad8260f10c57f0c8a36df94d14a0faa1616edd  /root/wk/runs/mem_real_3.npz
+a7db6d7eee87ddb58c3c908f18cbdf544c246a1ac7a523d1756d4b112b7f5f80  /root/wk/runs/mem_shuf_1.npz
+70d1c6fc12214fad19233b04d2567ae1f70017a9219bcf4c1a2c36af4c31bfc0  /root/wk/runs/mem_shuf_2.npz
+1b2981c60f9ed7aacb2760495a148e06186fd567751e8074955a3c66f5eafc44  /root/wk/runs/mem_shuf_3.npz
+251464b7051359b52034fb0c7e7082a1a514380d78e7b3e9021a25c33010eb3c  /root/wk/runs/tgn_real_1.npz
+7967ede686b460ecb92bc9ce2eb06560c59a3a49a0b65e5ea757e9c444ecef8b  /root/wk/runs/tgn_real_2.npz
+56da8f8259af92c846553df8a9d455d5afa59a912a2206eefaecc2b220c93c94  /root/wk/runs/tgn_real_3.npz
+d4f96821dc8f5c795aa871d4ba7e89f19895dcbebd993f4180e507e496b025fe  /root/wk/runs/tgn_real_4.npz
+7020eeade1b3f1ccd8173eb17bf503d46a982ce56f8690d269d136d7cb96c922  /root/wk/runs/tgn_real_5.npz
+a4211efe32a677a4fffdfa7f88f7c97c482c822a65f3cc2f7e8df615a3412d23  /root/wk/runs/tgn_shuf_1.npz
+41365c3cf1de3452e2303628997e2f32d23a1692204675c10ac2092de4c31630  /root/wk/runs/tgn_shuf_2.npz
+b8fc6cb2811903258801f1c6392325b5a3b8330704ef838f24ca2f49d2c0f125  /root/wk/runs/tgn_shuf_3.npz
+0bfefd38f1edbe2bebdd36e89d514badfb15798edbbf0899138d23a6ea092b95  /root/wk/runs/tgn_shuf_4.npz
+5a1fd24cc605ae2c18d393ec5c1186b93207b84d6bc88202c16b175b1d000084  /root/wk/runs/tgn_shuf_5.npz
+2026-12-30 03:03:09 UTC scores locked, labels compared next
