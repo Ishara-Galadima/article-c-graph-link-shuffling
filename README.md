@@ -1,4 +1,4 @@
-# Data and code for "Does the graph matter? A link-shuffling control for graph networks on user activity"
+# Data and code for "Explaining the gain of graph networks in insider threat detection via record-preserving link shuffling"
 
 - `protocols/`: the plan of the exploration, the rules of the new test (set 3), the hashes of rules, code and scores, the run log and the result as printed.
 - `paper/`: the two figures of the letter, and the code of Figure 1 (`figc.py`).
