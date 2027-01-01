@@ -1,0 +1,10 @@
+86e5da9a07c07fa36751cfebb1883d8f3cfe798af1760ffb976b9772b56a26a7  /root/em/runs/test_real_1.npz
+842dbddb029fd1975bcc65bbb4047023e4c205a71467b005176be1dc0c55b5ea  /root/em/runs/test_real_2.npz
+2cc7e9f910160c6dfd3eed341db255456ded2e1df5d49075e467c58fb43b4914  /root/em/runs/test_real_3.npz
+2ec2f025bdaeca6ba6b5b8ccbab4225362b1d7e5813633002cf1ac0b9e246dc4  /root/em/runs/test_real_4.npz
+d61f4daf25953102b2af8fad30bc01c7fc5aa7eda44f1aec376ec1f083dcce65  /root/em/runs/test_real_5.npz
+ec9e83c9d3c6167955426669318437310357dcfff30d0841bb6ab8a5fc860015  /root/em/runs/test_shuf_1.npz
+11dbfa7ec7959dd06c997641dcb7070285812687616b63578f75a7dc151b3fd7  /root/em/runs/test_shuf_2.npz
+d31affb9a8e6e637545e96b98e739b000fba3cdb2ebbe73d0d05442bf8f28443  /root/em/runs/test_shuf_3.npz
+39e9dbda6526c7a8db0c40dc5a609612408e9a3158d57576b46963bb6c5bcd88  /root/em/runs/test_shuf_4.npz
+b9d4a60a56b686e7328826bea406355741fa2b3490c953dbe9fc3c1c4697fd4a  /root/em/runs/test_shuf_5.npz

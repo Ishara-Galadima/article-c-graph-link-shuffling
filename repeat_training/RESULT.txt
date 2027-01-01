@@ -1,0 +1,35 @@
+SET 3: 384 insiders; training 0 = original
+           real  shuffled  diff
+training                       
+0         56.07     56.33 -0.26
+1         57.00     56.61  0.40
+2         56.29     55.46  0.83
+3         57.11     56.35  0.76
+4         57.35     57.00  0.35
+PRIMARY four new trainings: real 56.9, shuffled 56.4, difference +0.58 (-1.09 to 2.28) -> irrelevant; SD between trainings: real 0.45, shuffled 0.65, difference 0.25
+all five: real 56.8, shuffled 56.4, difference +0.41 (-1.09 to 2.01) -> irrelevant; SD between trainings: real 0.55, shuffled 0.57, difference 0.44
+                        real  shuffled  diff
+type                                        
+K1_leaver_removable     54.9      55.2  -0.3
+K2_colleague_machines   91.9      91.5   0.4
+N1_after_hours_copying  66.6      67.0  -0.4
+N2_slow_leak            59.0      58.0   1.0
+U1_cloud_upload         17.7      17.2   0.6
+U2_mail_forwarding      51.4      49.2   2.2
+
+SET 2: 320 insiders; training 0 = original
+           real  shuffled  diff
+training                       
+0         53.96     53.53  0.43
+1         53.76     53.06  0.70
+2         53.01     53.56 -0.55
+3         52.34     51.43  0.92
+4         53.59     53.98 -0.40
+four new trainings: real 53.2, shuffled 53.0, difference +0.17 (-2.30 to 2.36) -> irrelevant; SD between trainings: real 0.64, shuffled 1.12, difference 0.75
+all five: real 53.3, shuffled 53.1, difference +0.22 (-2.16 to 2.28) -> irrelevant; SD between trainings: real 0.66, shuffled 1.00, difference 0.66
+                       real  shuffled  diff
+type                                       
+K1_leaver_removable    48.3      48.6  -0.3
+K2_colleague_machines  89.6      88.4   1.1
+U1_cloud_upload        17.5      18.0  -0.5
+U2_mail_forwarding     57.3      56.9   0.4

@@ -1,0 +1,3 @@
+2026-12-31 15:00 UTC plan and code locked, runs start
+15:11 UTC set 3, training 1, cohort 1 was stopped by the system for lack of memory during scoring, before any score was written. It starts again with the same seed. watch.py now lets two processes score at a time; locked files unchanged.
+18:14 UTC all 64 files present, evaluation started (one run)
